@@ -23,5 +23,6 @@ Each project has its own folder with:
 
 - `README.md`: description, materials and assembly
 - cut files (`.svg`)
+- design source files (Fusion `.f3d`, where available)
 - instructions (`.pdf`, where available)
 - `images/`: photos and previews

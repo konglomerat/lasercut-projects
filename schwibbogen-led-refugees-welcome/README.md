@@ -25,6 +25,7 @@ the house and trees and gives the whole arch some depth.
 | File | Description |
 | --- | --- |
 | [`REV7_Schwibbogen_LED.svg`](REV7_Schwibbogen_LED.svg) | Cut file (revision 7), two sheets of 400 × 300 mm (whole document 400 × 600 mm) |
+| [`Schwibbogen_LED.f3d`](Schwibbogen_LED.f3d) | Fusion source file, use it to change the design or the material thickness |
 | [`images/cut-layout-preview.png`](images/cut-layout-preview.png) | Preview of the cut layout |
 | [`images/`](images/) | Photos of the finished piece and of the assembly |
 
