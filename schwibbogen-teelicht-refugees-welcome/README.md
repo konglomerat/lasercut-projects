@@ -5,14 +5,28 @@ as the [LED version](../schwibbogen-led-refugees-welcome/): a running family und
 of lettering. All parts plug together, so you need no glue and no tools, and it is built
 in about 5 minutes.
 
-![Assembly instructions, cover page](images/preview.png)
+![Finished tealight Schwibbogen, lit](images/schwibbogen-teelicht-lit.webp)
 
 ## Files
 
 | File | Description |
 | --- | --- |
 | [`Schwibbogen_Teelicht_Bauanleitung.pdf`](Schwibbogen_Teelicht_Bauanleitung.pdf) | Illustrated assembly instructions (German, 6 pages) |
-| *cut file* | *to be added* |
+| [`V1_kreuze_improved.svg`](V1_kreuze_improved.svg) | Cut file, all parts on one sheet of approx. 370 × 233 mm |
+| [`Refugees_Welcome_Motiv1_Kreuze.f3z`](Refugees_Welcome_Motiv1_Kreuze.f3z) | Fusion source file, use it to change the design or the material thickness |
+| [`images/`](images/) | Photo, preview of the instructions and cut-layout preview |
+
+### Colour layers in the SVG
+
+| Colour | Content | Suggested setting |
+| --- | --- | --- |
+| Red (`#ff0000`) | Inner contours: lettering and family | Cut first |
+| Blue (`#0000ff`) | Outer contours of all parts | Cut last |
+
+Cutting inner contours before outer contours stops parts from shifting before they are done.
+The arch is nested upside down on the sheet to save material.
+
+![Cut layout preview](images/cut-layout-preview.png)
 
 ## Parts
 

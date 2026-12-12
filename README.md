@@ -6,7 +6,7 @@ Collection of our laser projects, with cut files, assembly instructions and phot
 
 | Project | Description | Light |
 | --- | --- | --- |
-| [Schwibbogen LED – „Refugees Welcome“](schwibbogen-led-refugees-welcome/) | Two-layer Schwibbogen, backlit with an LED strip, „Refugees Welcome“ motif with seven candles, house and fir trees | LED strip |
+| [Schwibbogen LED – „Refugees Welcome“](schwibbogen-led-refugees-welcome/) | Two-layer Schwibbogen, backlit with an LED strip with timer, „Refugees Welcome“ motif with seven candles, house and fir trees. Snaps together without glue or tools | LED strip, 3 × AAA |
 | [Schwibbogen Teelicht – „Refugees Welcome“](schwibbogen-teelicht-refugees-welcome/) | Plug-together Schwibbogen with the same motif, no glue or tools needed, holds four tealights | 4 × tealight |
 
 ### Schwibbogen LED – „Refugees Welcome“
@@ -15,7 +15,7 @@ Collection of our laser projects, with cut files, assembly instructions and phot
 
 ### Schwibbogen Teelicht – „Refugees Welcome“
 
-<a href="schwibbogen-teelicht-refugees-welcome/"><img src="schwibbogen-teelicht-refugees-welcome/images/preview.png" width="480" alt="Tealight Schwibbogen Refugees Welcome"></a>
+<a href="schwibbogen-teelicht-refugees-welcome/"><img src="schwibbogen-teelicht-refugees-welcome/images/schwibbogen-teelicht-lit.webp" width="480" alt="Tealight Schwibbogen Refugees Welcome"></a>
 
 ## Folder structure
 
@@ -23,6 +23,6 @@ Each project has its own folder with:
 
 - `README.md`: description, materials and assembly
 - cut files (`.svg`)
-- design source files (Fusion `.f3d`, where available)
+- design source files (Fusion `.f3d` / `.f3z`, where available)
 - instructions (`.pdf`, where available)
 - `images/`: photos and previews
