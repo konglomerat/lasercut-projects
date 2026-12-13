@@ -57,3 +57,10 @@ The full illustrated instructions are in the [PDF](Schwibbogen_Teelicht_Bauanlei
 
 - [Schwibbogen LED – „Refugees Welcome“](../schwibbogen-led-refugees-welcome/):
   the version with LED backlight.
+
+## License
+
+© 2026 Konglomerat e.V., licensed under
+[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/): you may use, share and
+modify these files, but not for commercial purposes, with credit to Konglomerat e.V.,
+and modified versions must use the same license. See [`LICENSE`](../LICENSE) for details.
