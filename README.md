@@ -1,11 +1,11 @@
-# lasercut-projects
+# Konglomerat lasercut projects
 
 Collection of our laser projects
 
 ## Projects
 
-| Project | Description | Light |
-| --- | --- | --- |
+| Project | Description
+| --- | ---
 | [Schwibbogen LED – „Refugees Welcome“](schwibbogen-led-refugees-welcome/) | Two-layer Schwibbogen for LED strip lights. all parts snap together without glue or tools
 | [Schwibbogen Teelicht – „Refugees Welcome“](schwibbogen-teelicht-refugees-welcome/) | Schwibbogen with similar motif, but simpler construsction and designed for Tealights. Also needs no glue or tools
 
