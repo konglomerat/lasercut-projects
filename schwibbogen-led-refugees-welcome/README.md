@@ -76,3 +76,10 @@ The full illustrated instructions are in the [PDF](Schwibbogen_LED_Bauanleitung.
 
 - [Schwibbogen Teelicht – „Refugees Welcome“](../schwibbogen-teelicht-refugees-welcome/):
   the same motif as a simple plug-together arch for tealights.
+
+## License
+
+© 2026 Konglomerat e.V., licensed under
+[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/): you may use, share and
+modify these files, but not for commercial purposes, with credit to Konglomerat e.V.,
+and modified versions must use the same license. See [`LICENSE`](../LICENSE) for details.
